@@ -1,4 +1,3 @@
-Python
 import datetime
 import email.utils
 import html
